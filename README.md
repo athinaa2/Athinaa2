@@ -103,3 +103,8 @@ PHP · Laravel · MySQL
 ### ✨ Learning, Building & Growing Every Day.
 
 </div>
+## 🐍 My GitHub Contributions
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/athinaa2/athinaa2/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</div>
