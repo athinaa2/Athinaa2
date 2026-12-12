@@ -1,110 +1,101 @@
 <div align="center">
 
-# Hi, I'm Alae Haqiq! 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:19122E,50:493B76,100:9B8ACB&height=220&section=header&text=Alae%20Haqiq&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Data%20Engineering%20Student%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=17" />
 
-### Data Engineering Student | Python Developer | AI Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=B9A5F5&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Exploring+the+World+of+Data+%F0%9F%93%8A;Building+with+Python+%F0%9F%90%8D;Discovering+AI+%26+Machine+Learning+%F0%9F%A4%96;Always+Learning%2C+Always+Growing+%E2%9C%A8" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=Exploring+the+World+of+Data;Building+Projects+with+Python;Learning+AI+%26+Machine+Learning;Always+Learning+Something+New!" alt="Typing SVG" />
+<br>
 
-📍 Tangier, Morocco
+<a href="https://github.com/athinaa2">
+<img src="https://komarev.com/ghpvc/?username=athinaa2&label=PROFILE+VIEWS&color=9B8ACB&style=for-the-badge" />
+</a>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 🌷 About Me
 
-I'm a Data Engineering student at the Faculty of Sciences and Techniques of Tangier (FST).
+Hello! I'm **Alae**, a Data Engineering student at the Faculty of Sciences and Techniques of Tangier (FST), Morocco.
 
-I'm interested in data processing, data analysis, artificial intelligence, and software development.
+I'm passionate about data, programming, artificial intelligence, and building practical solutions through technology.
 
-I enjoy exploring new technologies, working on practical projects, and continuously improving my technical skills.
+I enjoy learning new technologies, exploring innovative ideas, and turning knowledge into real-world projects.
 
-- 🎓 Currently pursuing a Bachelor's degree in Data Engineering.
-- 💻 Interested in Python, SQL, Data Analysis and AI.
-- 🌱 Currently exploring Machine Learning and Data Engineering.
-- 🚀 Always motivated to learn and build new projects.
+- 🎓 Data Engineering Student — FST Tangier.
+- 🐍 Interested in Python and Data Analysis.
+- 🤖 Exploring Artificial Intelligence & Machine Learning.
+- 📊 Interested in Data Processing and Data Engineering.
+- 🌱 Always learning and improving my technical skills.
 
 ---
 
-## 🛠️ Technical Skills
+## 💻 Tech Stack & Skills
 
-**Programming Languages**
+### Programming Languages
 
-Python · C · PHP · JavaScript
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,php,js" />
+</p>
 
-**Data Analysis & Visualization**
+### Data Analysis & Databases
 
-Pandas · NumPy · Matplotlib · Power BI
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
+</p>
 
-**AI & Machine Learning**
+**Libraries:** Pandas · NumPy · Matplotlib · Scikit-learn
 
-Scikit-learn · k-NN · Machine Learning · LLM
+### AI & Computer Vision
 
-**Computer Vision**
+<p>
+<img src="https://skillicons.dev/icons?i=opencv" />
+</p>
 
-OpenCV · MediaPipe
+**Technologies:** MediaPipe · Machine Learning · k-NN
 
-**Databases**
+### Frameworks & Web Development
 
-SQL · MySQL · SQLite
+<p>
+<img src="https://skillicons.dev/icons?i=laravel,html,css,bootstrap" />
+</p>
 
-**Frameworks & Web Development**
+**Other:** Streamlit · jQuery · AJAX
 
-Laravel · Streamlit · HTML · CSS
+### Tools & Environments
 
-**Systems & Tools**
+<p>
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,vscode,arduino" />
+</p>
 
-Linux (Ubuntu) · Bash · Git · GitHub · VS Code · Excel
+**Other:** Power BI · Microsoft Excel · Pytest
 
 ---
 
 ## 🚀 Featured Projects
 
-🔹 **Intelligent University Timetable Management System**  
-Python · Streamlit · Pandas
+### 📅 Intelligent University Timetable Management System
 
-🔹 **Intelligent Gesture Recognition System**  
-Python · OpenCV · MediaPipe · Arduino
+An intelligent application designed to generate and manage university schedules while respecting multiple constraints.
 
-🔹 **School Management System**  
-PHP · Laravel · MySQL
+**Technologies:** Python · Streamlit · Pandas
 
----
+### 🖐️ Intelligent Gesture Recognition System
 
-## 📊 GitHub Statistics
+A computer vision project that recognizes hand gestures in real time and communicates with an Arduino microcontroller.
 
-<div align="center">
+**Technologies:** Python · OpenCV · MediaPipe · Arduino
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=athinaa2&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+### 🎓 School Management System
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=athinaa2&layout=compact&theme=transparent&hide_border=true" />
+A web-based application designed to facilitate the management of academic activities and educational information.
 
-</div>
+**Technologies:** PHP · Laravel · MySQL
 
 ---
 
-## 🤝 Let's Connect!
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/alae-haqiq-8b6053319/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="https://github.com/athinaa2">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-</a>
-
-</div>
-
-<div align="center">
-
-### ✨ Learning, Building & Growing Every Day.
-
-</div>
-## 🐍 My GitHub Contributions
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/athinaa2/athinaa2/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</div>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=athinaa2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B9A5F5&icon_color=9B8
