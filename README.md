@@ -14,7 +14,7 @@
 
 ---
 
-## 🌷 About Me
+## About Me
 
 Hello! I'm **Alae**, a Data Engineering student at the Faculty of Sciences and Techniques of Tangier (FST), Morocco.
 
@@ -98,4 +98,36 @@ A web-based application designed to facilitate the management of academic activi
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=athinaa2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B9A5F5&icon_color=9B8
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=athinaa2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B9A5F5&icon_color=9B8ACB&text_color=FFFFFF&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=athinaa2&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B9A5F5&text_color=FFFFFF" />
+
+</div>
+
+🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/athinaa2/athinaa2/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" width="100%" />
+
+</div>
+
+🤝 Let's Connect!
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/alae-haqiq-8b6053319/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-9B8ACB?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/athinaa2">
+<img src="https://img.shields.io/badge/GitHub-Follow-493B76?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br><br>
+
+✨ Learning, Building & Growing Every Day.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9B8ACB,50:493B76,100:19122E&height=100&section=footer" />
+
+</div>
